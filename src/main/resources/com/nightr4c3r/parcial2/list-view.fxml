@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.nightr4c3r.parcial2.HelloController" style="-fx-background-color: black;" >
+    <top>
+        <Label text="Listado de Inmuebles" BorderPane.alignment="CENTER" style="-fx-font-size: 18; -fx-padding: 10; -fx-text-fill: white " />
+    </top>
+    <center>
+        <VBox spacing="10">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10" />
+            </padding>
+            <TableView fx:id="inmueblesTableView" prefWidth="700" prefHeight="400">
+                <columns>
+                    <TableColumn text="Tipo" prefWidth="120">
+                        <cellValueFactory>
+                            <PropertyValueFactory property="tipo" />
+                        </cellValueFactory>
+                    </TableColumn>
+                    <TableColumn text="Ciudad" prefWidth="180">
+                        <cellValueFactory>
+                            <PropertyValueFactory property="ciudad" />
+                        </cellValueFactory>
+                    </TableColumn>
+                    <TableColumn text="Habitaciones" prefWidth="130">
+                        <cellValueFactory>
+                            <PropertyValueFactory property="numeroHabitaciones" />
+                        </cellValueFactory>
+                    </TableColumn>
+                    <TableColumn text="Pisos" prefWidth="100">
+                        <cellValueFactory>
+                            <PropertyValueFactory property="numeroPisos" />
+                        </cellValueFactory>
+                    </TableColumn>
+                    <TableColumn text="Precio" prefWidth="170">
+                        <cellValueFactory>
+                            <PropertyValueFactory property="precio" />
+                        </cellValueFactory>
+                    </TableColumn>
+                </columns>
+            </TableView>
+            <HBox spacing="10">
+                <Button text="Eliminar" onAction="#onEliminarClick" style="-fx-background-color: white; -fx-text-fill: black "/>
+                <Button text="Regresar al Formulario" onAction="#onIrAFormClick" style="-fx-background-color: white; -fx-text-fill: black"/>
+            </HBox>
+        </VBox>
+    </center>
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10" />
+    </padding>
+</BorderPane>
